@@ -1,26 +1,28 @@
 ## Välkommen till Gritty Café wiki! 
 
-### Liten handbok för dig som vill utveckla vidare webbsidan Gritty Café :sparkles:
+<img src="https://user-images.githubusercontent.com/57414079/151241123-9dfdf774-ac3b-4d24-bc56-cc1e2178cd0f.png" width="215" height="103" alt="logo">
 
-#### Använd programvara:
+### Liten handbok för dig som vill utveckla vidare webbsidan :sparkles: Gritty Café :sparkles:
+
+#### :pushpin: _Använd programvara:_
 * Visual Studio Code
 * GitHub Desktop
 
-#### Hosting:
+#### :pushpin: _Hosting:_
 * GitHub
 * GitHub Pages
 
-#### Använda språk:
+#### :pushpin: _Använda språk:_
 * HTML5
 * CSS3
 
 Ingen JavaScript, men det går bra att lägga till i framtiden.
 
-#### "Svensk" färgschema:
+#### :pushpin: _"Svensk" färgschema:_
 * #fecc00 (gul)
 * #006aa7 (blå)
 
-#### Projektets struktur:
+#### :pushpin: _Projektets struktur:_
 * index.html
 * menu.html
 * history.html
@@ -33,7 +35,7 @@ Varje sida har logo, header, navigation bar, content och footer.
 
 Vänligen följ projektets struktur och färgschema när du skapar nya hemsidor.
 
-#### Författare :pen:
+#### :pushpin: _Författare_ :pen:
 * [@johan-at-grit](https://github.com/johan-at-grit/)
 * [@margareta75](https://github.com/margareta75/)
 
