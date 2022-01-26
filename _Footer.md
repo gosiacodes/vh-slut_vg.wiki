@@ -1,1 +1,1 @@
-Copyright &copy; 2022 | [@johan-at-grit](https://github.com/johan-at-grit) | [margareta75](https://github.com/margareta75)
+Copyright &copy; 2022 | Gritty Café developers | [@johan-at-grit](https://github.com/johan-at-grit) | [@margareta75](https://github.com/margareta75)
