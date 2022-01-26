@@ -33,9 +33,9 @@ Varje sida har logo, header, navigation bar, content och footer.
 
 Vänligen följ projektets struktur och färgschema när du skapar nya hemsidor.
 
-#### Författare:
+#### Författare :pen:
 * [@johan-at-grit](https://github.com/johan-at-grit/)
-* sparkles: [@margareta75](https://github.com/margareta75/)
+* [@margareta75](https://github.com/margareta75/)
 
 
 
