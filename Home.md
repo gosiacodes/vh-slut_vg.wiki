@@ -1,6 +1,6 @@
-## Välkommen till Gitty Café wiki!
+## Välkommen till Gritty Café wiki! 
 
-### Liten handbok för dig som vill utveckla vidare webbsidan Gitty Café.
+### Liten handbok för dig som vill utveckla vidare webbsidan Gritty Café :sparkles:
 
 #### Använd programvara:
 * Visual Studio Code
@@ -35,7 +35,7 @@ Vänligen följ projektets struktur och färgschema när du skapar nya hemsidor.
 
 #### Författare:
 * [@johan-at-grit](https://github.com/johan-at-grit/)
-* [@margareta75](https://github.com/margareta75/)
+* sparkles: [@margareta75](https://github.com/margareta75/)
 
 
 
