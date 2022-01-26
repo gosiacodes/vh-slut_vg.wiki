@@ -1,0 +1,1 @@
+Copyright &copy; 2022 | [@johan-at-grit](https://github.com/johan-at-grit) | [margareta75](https://github.com/margareta75)
