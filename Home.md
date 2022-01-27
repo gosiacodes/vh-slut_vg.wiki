@@ -5,8 +5,8 @@
 ### Liten handbok för dig som vill utveckla vidare webbsidan :sparkles: Gritty Café :sparkles:
 
 #### :pushpin: _Använd programvara:_
-* Visual Studio Code
-* GitHub Desktop
+* Visual Studio Code / Version: 1.63.2
+* GitHub Desktop / Version: 2.9.6 (x64)
 
 #### :pushpin: _Hosting:_
 * GitHub
