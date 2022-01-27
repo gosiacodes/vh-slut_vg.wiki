@@ -30,6 +30,7 @@ Ingen JavaScript, men det går bra att lägga till i framtiden.
 * about.html
 * css mapp med css-filer
 * img mapp med bilder
+* README.md fil
 
 Varje sida har logo, header, navigation bar, content och footer.
 
