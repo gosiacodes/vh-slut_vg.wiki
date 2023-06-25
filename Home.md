@@ -39,7 +39,7 @@ Vänligen följ projektets struktur och färgschema när du skapar nya hemsidor.
 #### :pushpin: _Contributors_ :pen:
 * [@johan-at-grit](https://github.com/johan-at-grit/)
 * [@aftonstrale-knowit](https://github.com/aftonstrale-knowit)
-* [@margareta75](https://github.com/margareta75/)
+* [@gosiacodes](https://github.com/gosiacodes/)
 
 
 
